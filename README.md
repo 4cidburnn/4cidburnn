@@ -4,7 +4,7 @@ Red teamer · Penetration tester · Certified Ethical Hacker
 
 Based in the Dominican Republic. I build offensive security tools,
 payloads, and scripts — curently for the Hak5 WiFi Pineapple Pager
-and wireless security research. Active competitor(2 times winner) and presenter
+and wireless security research. Active competitor(2 times winner) and 2 times presenter
 at HackConRD. Wardriving contributor on WiGLE.
 
 ---
