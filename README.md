@@ -25,5 +25,5 @@ at HackConRD. Wardriving contributor on WiGLE.
 
 ### Find me
 - 📸 Instagram: [@4c1d.burn](https://instagram.com/4c1d.burn)
-- 🌐 Blog & tools: [theundergrid.netlify.app](https://theundergrid.netlify.app)
+- 🌐 Blog & tools: [theundergrid](https://theundergrid.netlify.app)
 - 📧 acidb0923@gmail.com
